@@ -1,4 +1,4 @@
-# Amasya Gezi Rehberi
+# Amasya Gezi Rehberi      (Canlı site:https://tltgs05-art.github.io/Bil113-odev/)
 
 Web Teknolojileri dönem ödevi (Seçenek A – Bireysel Web Sitesi) için hazırlanmış Amasya gezi tanıtım sitesi.
 
